@@ -7,11 +7,11 @@ I study Computer Science in the 2+2 programme of Satbayev University and City Un
 ## Running now
 
 <p>
-<a href="https://aqy.kz"><picture><source media="(prefers-color-scheme: light)" srcset="img/site-light.svg"><img src="img/site-dark.svg" alt="aqy.kz" width="160"></picture></a>
-<a href="https://qb.aqy.kz"><picture><source media="(prefers-color-scheme: light)" srcset="img/qb-light.svg"><img src="img/qb-dark.svg" alt="Question Bank" width="160"></picture></a>
-<a href="https://dorm.kz"><picture><source media="(prefers-color-scheme: light)" srcset="img/dorm-light.svg"><img src="img/dorm-dark.svg" alt="dorm.kz" width="160"></picture></a>
-<a href="https://dorm.kz/404"><picture><source media="(prefers-color-scheme: light)" srcset="img/room404-light.svg"><img src="img/room404-dark.svg" alt="Room 404" width="160"></picture></a>
-<a href="https://aqy.kz/tezjol"><picture><source media="(prefers-color-scheme: light)" srcset="img/tezjol-light.svg"><img src="img/tezjol-dark.svg" alt="Tezjol" width="160"></picture></a>
+<a href="https://aqy.kz"><picture><source media="(prefers-color-scheme: light)" srcset="img/site-light.svg"><img src="img/site-dark.svg" alt="aqy.kz" width="136"></picture></a>
+<a href="https://qb.aqy.kz"><picture><source media="(prefers-color-scheme: light)" srcset="img/qb-light.svg"><img src="img/qb-dark.svg" alt="Question Bank" width="136"></picture></a>
+<a href="https://dorm.kz"><picture><source media="(prefers-color-scheme: light)" srcset="img/dorm-light.svg"><img src="img/dorm-dark.svg" alt="dorm.kz" width="136"></picture></a>
+<a href="https://dorm.kz/404"><picture><source media="(prefers-color-scheme: light)" srcset="img/room404-light.svg"><img src="img/room404-dark.svg" alt="Room 404" width="136"></picture></a>
+<a href="https://aqy.kz/tezjol"><picture><source media="(prefers-color-scheme: light)" srcset="img/tezjol-light.svg"><img src="img/tezjol-dark.svg" alt="Tezjol" width="136"></picture></a>
 </p>
 
 Tezjol is a first-semester web project, a site for a made-up scooter rental. The rest are described below.
